@@ -6,7 +6,15 @@ Graph Quest is an interactive adventure game that teaches children aged 8–14 t
 
 > Academic project topic: **Graph-Based Puzzles and Games**
 
-![Title screen](docs/screenshots/01-title-screen.jpg)
+## ▶ Play the game
+
+[![Play Graph Quest](https://img.shields.io/badge/PLAY_NOW-Graph_Quest-22B573?style=for-the-badge)](https://manan316.github.io/GraphLab/)
+
+**Live link:** <https://manan316.github.io/GraphLab/>
+
+Runs in any modern browser on a computer, tablet or phone. No installation or sign-up needed; progress is saved in your own browser.
+
+[![Title screen](docs/screenshots/01-title-screen.jpg)](https://manan316.github.io/GraphLab/)
 
 ---
 
@@ -84,6 +92,7 @@ Graph Quest turns every abstract idea into something a child can touch. Houses b
 | Storage | Browser `localStorage` |
 | Sound | Web Audio API (synthesised, no audio files) |
 | Tests | Vitest |
+| Hosting | GitHub Pages, deployed by GitHub Actions |
 
 ## 8. System architecture
 
@@ -195,6 +204,10 @@ npm run preview    # serve the production build locally
 The production build uses relative paths and a hash router, so `dist/` can be served from any static host or opened from a USB stick via `npm run preview`.
 
 **Classroom demo tip:** open *Settings → Teacher mode* to unlock every world and level instantly.
+
+### Deployment
+
+The live game at <https://manan316.github.io/GraphLab/> is published by [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml). Every push to `main` installs dependencies, runs the tests, builds the game and deploys `dist/` to GitHub Pages. If a test or the build fails, nothing is published.
 
 ## 13. Testing
 
